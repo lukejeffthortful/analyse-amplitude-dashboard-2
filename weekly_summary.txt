@@ -1,17 +1,17 @@
-Week 47 Analysis (2026-11-16 to 2026-11-22):
+Week 48 Analysis (2026-11-23 to 2026-11-29):
 
-Sessions down 88.3% YoY (21,546 vs 183,734), session conversion down 1.8 ppts YoY (17.6% vs 19.4%), sessions per user down 19.8% YoY (1.30 vs 1.62), and user conversion down 2.4 ppts YoY (24.8% vs 27.3%). 
+Sessions down 89.3% YoY (26,829 vs 251,061), session conversion up 0.2 ppts YoY (19.3% vs 19.1%), sessions per user down 17.6% YoY (1.31 vs 1.59), and user conversion down 3.5 ppts YoY (26.8% vs 30.3%). 
 
 Platform Analysis:
-Web 76%, App 24% of sessions
+Web 74%, App 26% of sessions
 
-Web: sessions down 87.3% YoY (16,464 vs 129,728), conversion down 2.9 ppts YoY (16.7% vs 19.6%)
-Apps: sessions down 90.6% YoY (5,082 vs 54,006), conversion up 1.5 ppts YoY (20.4% vs 18.9%)
+Web: sessions down 89.2% YoY (19,736 vs 182,450), conversion down 0.1 ppts YoY (18.6% vs 18.8%)
+Apps: sessions down 89.7% YoY (7,093 vs 68,611), conversion up 1.3 ppts YoY (21.1% vs 19.8%)
 
-Sessions per user: Web down 17.0% YoY (1.21 vs 1.46), App down 21.5% YoY (1.63 vs 2.08)
-User conversion: Web down 3.3 ppts YoY (21.7% vs 25.0%), App up 3.5 ppts YoY (40.4% vs 37.0%)
+Sessions per user: Web down 15.4% YoY (1.21 vs 1.43), App down 23.2% YoY (1.68 vs 2.19)
+User conversion: Web down 4.9 ppts YoY (23.5% vs 28.4%), App up 3.3 ppts YoY (41.4% vs 38.1%)
 
 GA4 vs Amplitude Session Comparison:
-Total Sessions: Amplitude 21,546, GA4 165,131 (+666.4% variance)
-Web Sessions: Amplitude 16,464, GA4 142,312 (+764.4% variance)
-App Sessions: Amplitude 5,082, GA4 22,819 (+349.0% variance)
+Total Sessions: Amplitude 26,829, GA4 160,452 (+498.1% variance)
+Web Sessions: Amplitude 19,736, GA4 135,633 (+587.2% variance)
+App Sessions: Amplitude 7,093, GA4 24,819 (+249.9% variance)
