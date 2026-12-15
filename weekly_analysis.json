@@ -1,133 +1,133 @@
 {
   "week_info": {
-    "iso_week": 49,
+    "iso_week": 50,
     "year": 2026,
-    "date_range": "2026-11-30 to 2026-12-06"
+    "date_range": "2026-12-07 to 2026-12-13"
   },
   "amplitude_metrics": {
     "sessions": {
       "apps": {
-        "current": 9844.0,
-        "previous": 79272.0,
-        "yoy_change": -87.6
+        "current": 12844.0,
+        "previous": 81812.0,
+        "yoy_change": -84.3
       },
       "web": {
-        "current": 31785.0,
-        "previous": 212987.0,
-        "yoy_change": -85.1
+        "current": 40470.0,
+        "previous": 240534.0,
+        "yoy_change": -83.2
       },
       "combined": {
-        "current": 41629.0,
-        "previous": 292259.0,
-        "yoy_change": -85.8
+        "current": 53314.0,
+        "previous": 322346.0,
+        "yoy_change": -83.5
       }
     },
     "sessions_per_user": {
       "apps": {
-        "current": 1.721279944046162,
-        "previous": 2.247894512973203,
-        "yoy_change": -23.4
+        "current": 1.7104807564256226,
+        "previous": 2.2645039858281666,
+        "yoy_change": -24.5
       },
       "web": {
-        "current": 1.2066118846534277,
-        "previous": 1.431143035686688,
-        "yoy_change": -15.7
+        "current": 1.2291198444997875,
+        "previous": 1.4081797531789335,
+        "yoy_change": -12.7
       },
       "combined": {
-        "current": 1.3047340993281848,
-        "previous": 1.6035103312813423,
-        "yoy_change": -18.6
+        "current": 1.325592381710137,
+        "previous": 1.5728031227128567,
+        "yoy_change": -15.7
       }
     },
     "session_conversion": {
       "apps": {
-        "current": 0.20564925828083722,
-        "previous": 0.20623927742456352,
-        "yoy_change": -0.1
+        "current": 0.21947991279975085,
+        "previous": 0.21853762284261477,
+        "yoy_change": 0.1
       },
       "web": {
-        "current": 0.16282443470308114,
-        "previous": 0.1969087315188251,
-        "yoy_change": -3.4
+        "current": 0.17259698542129973,
+        "previous": 0.1926089450971588,
+        "yoy_change": -2.0
       },
       "combined": {
-        "current": 0.17296815961108036,
-        "previous": 0.19943953821781366,
-        "yoy_change": -2.6
+        "current": 0.18389166072701355,
+        "previous": 0.19918969058092856,
+        "yoy_change": -1.5
       }
     },
     "user_conversion": {
       "apps": {
-        "current": 0.43271259857095257,
-        "previous": 0.41273748658713627,
-        "yoy_change": 2.0
+        "current": 0.436400882445635,
+        "previous": 0.4391126318151223,
+        "yoy_change": -0.3
       },
       "web": {
-        "current": 0.25086521949715995,
-        "previous": 0.26497701266457285,
-        "yoy_change": -1.4
+        "current": 0.2194826467225021,
+        "previous": 0.2764636389265529,
+        "yoy_change": -5.7
       },
       "combined": {
-        "current": 0.2843195541770828,
-        "previous": 0.2912681544456252,
-        "yoy_change": -0.7
+        "current": 0.2532739054910078,
+        "previous": 0.3045835359955405,
+        "yoy_change": -5.1
       }
     },
     "metadata": {
       "source": "amplitude",
-      "iso_week": 49,
+      "iso_week": 50,
       "year": 2026,
-      "date_range": "2026-11-30 to 2026-12-06"
+      "date_range": "2026-12-07 to 2026-12-13"
     }
   },
   "ga4_metrics": {
     "sessions": {
       "apps": {
-        "current": 30749,
-        "previous": 34317,
-        "yoy_change": -10.4
+        "current": 38336,
+        "previous": 39503,
+        "yoy_change": -3.0
       },
       "web": {
-        "current": 186983,
-        "previous": 189511,
-        "yoy_change": -1.3
+        "current": 236766,
+        "previous": 217740,
+        "yoy_change": 8.7
       },
       "combined": {
-        "current": 217732,
-        "previous": 223828,
-        "yoy_change": -2.7
+        "current": 275102,
+        "previous": 257243,
+        "yoy_change": 6.9
       }
     },
     "metadata": {
       "source": "ga4",
-      "iso_week": 49,
+      "iso_week": 50,
       "year": 2026,
-      "date_range": "2026-11-30 to 2026-12-06"
+      "date_range": "2026-12-07 to 2026-12-13"
     }
   },
   "variance_analysis": {
     "app_sessions": {
-      "amplitude": 9844.0,
-      "ga4": 30749,
-      "variance_pct": 212.4,
+      "amplitude": 12844.0,
+      "ga4": 38336,
+      "variance_pct": 198.5,
       "variance_direction": "ga4_higher"
     },
     "web_sessions": {
-      "amplitude": 31785.0,
-      "ga4": 186983,
-      "variance_pct": 488.3,
+      "amplitude": 40470.0,
+      "ga4": 236766,
+      "variance_pct": 485.0,
       "variance_direction": "ga4_higher"
     },
     "combined_sessions": {
-      "amplitude": 41629.0,
-      "ga4": 217732,
-      "variance_pct": 423.0,
+      "amplitude": 53314.0,
+      "ga4": 275102,
+      "variance_pct": 416.0,
       "variance_direction": "ga4_higher"
     },
     "insights": {
       "consistent_variance": true,
       "typical_range": "major_measurement_differences",
-      "growth_trend_alignment": "similar_yoy_patterns"
+      "growth_trend_alignment": "divergent_yoy_patterns"
     }
   },
   "comparison_enabled": true
